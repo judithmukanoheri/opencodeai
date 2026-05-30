@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <rect width="400" height="500" fill="#e2e8f0"/>
+  <rect x="140" y="150" width="120" height="100" rx="8" fill="#1e293b" opacity="0.15"/>
+  <line x1="170" y1="190" x2="230" y2="190" stroke="#1e293b" stroke-width="3" stroke-linecap="round" opacity="0.3"/>
+  <line x1="180" y1="205" x2="220" y2="205" stroke="#1e293b" stroke-width="3" stroke-linecap="round" opacity="0.3"/>
+  <line x1="175" y1="220" x2="225" y2="220" stroke="#1e293b" stroke-width="3" stroke-linecap="round" opacity="0.3"/>
+  <path d="M160 280 L200 240 L240 280 Z" fill="#1e293b" opacity="0.1"/>
+  <circle cx="200" cy="300" r="30" fill="none" stroke="#1e293b" stroke-width="2" opacity="0.15"/>
+  <text x="200" y="380" text-anchor="middle" font-family="Arial" font-size="20" fill="#1e293b" opacity="0.5">Product Image</text>
+</svg>

@@ -1,0 +1,115 @@
+<mxfile host="Electron" modified="2026-05-29T10:00:00.000Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.0 Chrome/134.0.6998.88 Electron/34.3.2 Safari/537.36" etag="sms-erd" version="26.0.0">
+  <diagram name="ERD-SMS" id="sms-erd">
+    <mxGraphModel dx="1429" dy="793" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Product Entity -->
+        <mxCell id="2" value="Product" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;rounded=1;shadow=1;strokeColor=#1a1a2e;fillColor=#16213e;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="120" y="200" width="260" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="PK productCode: VARCHAR" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontStyle=1;fontColor=#E9C46A;" vertex="1" parent="2">
+          <mxGeometry y="30" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="productName: VARCHAR" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontColor=#ffffff;" vertex="1" parent="2">
+          <mxGeometry y="60" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="category: VARCHAR" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontColor=#ffffff;" vertex="1" parent="2">
+          <mxGeometry y="90" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="quantityInStock: INT" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontColor=#ffffff;" vertex="1" parent="2">
+          <mxGeometry y="120" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="unitPrice: DECIMAL" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontColor=#ffffff;" vertex="1" parent="2">
+          <mxGeometry y="150" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="supplierName: VARCHAR" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontColor=#ffffff;" vertex="1" parent="2">
+          <mxGeometry y="180" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="dateReceived: DATE" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontColor=#ffffff;" vertex="1" parent="2">
+          <mxGeometry y="210" width="260" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Warehouse Entity -->
+        <mxCell id="10" value="Warehouse" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;rounded=1;shadow=1;strokeColor=#1a1a2e;fillColor=#16213e;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="600" y="200" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="PK warehouseCode: VARCHAR" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontStyle=1;fontColor=#E9C46A;" vertex="1" parent="10">
+          <mxGeometry y="30" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="warehouseName: VARCHAR" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontColor=#ffffff;" vertex="1" parent="10">
+          <mxGeometry y="60" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="warehouseLocation: VARCHAR" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontColor=#ffffff;" vertex="1" parent="10">
+          <mxGeometry y="90" width="260" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- StockTransaction Entity -->
+        <mxCell id="14" value="StockTransaction" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;rounded=1;shadow=1;strokeColor=#1a1a2e;fillColor=#16213e;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="300" y="580" width="300" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="PK transactionId: ObjectID" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontStyle=1;fontColor=#E9C46A;" vertex="1" parent="14">
+          <mxGeometry y="30" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="transactionDate: DATE" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontColor=#ffffff;" vertex="1" parent="14">
+          <mxGeometry y="60" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="quantityMoved: INT" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontColor=#ffffff;" vertex="1" parent="14">
+          <mxGeometry y="90" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="transactionType: ENUM(In, Out)" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontColor=#ffffff;" vertex="1" parent="14">
+          <mxGeometry y="120" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="FK productCode: VARCHAR" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontStyle=1;fontColor=#F4A261;" vertex="1" parent="14">
+          <mxGeometry y="150" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="FK warehouseCode: VARCHAR" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontStyle=1;fontColor=#F4A261;" vertex="1" parent="14">
+          <mxGeometry y="180" width="300" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Relationship: Product 1 ----< N StockTransaction -->
+        <mxCell id="21" value="" style="endArrow=open;endSize=12;startArrow=open;startSize=12;dashed=1;endFill=0;startFill=0;strokeColor=#E9C46A;" edge="1" parent="1">
+          <mxGeometry width="100" relative="1" as="geometry">
+            <mxPoint x="250" y="470" as="sourcePoint" />
+            <mxPoint x="450" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="22" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#E9C46A;" vertex="1" parent="1">
+          <mxGeometry x="235" y="510" width="30" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="N" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#E9C46A;" vertex="1" parent="1">
+          <mxGeometry x="455" y="550" width="30" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Relationship: Warehouse 1 ----< N StockTransaction -->
+        <mxCell id="24" value="" style="endArrow=open;endSize=12;startArrow=open;startSize=12;dashed=1;endFill=0;startFill=0;strokeColor=#E9C46A;" edge="1" parent="1">
+          <mxGeometry width="100" relative="1" as="geometry">
+            <mxPoint x="730" y="320" as="sourcePoint" />
+            <mxPoint x="600" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="25" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#E9C46A;" vertex="1" parent="1">
+          <mxGeometry x="700" y="420" width="30" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="N" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#E9C46A;" vertex="1" parent="1">
+          <mxGeometry x="580" y="610" width="30" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="27" value="Legend" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;rounded=1;shadow=1;strokeColor=#2d2d2d;fillColor=#2d2d2d;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="820" y="80" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="28" value="PK = Primary Key" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontStyle=0;fontColor=#E9C46A;" vertex="1" parent="27">
+          <mxGeometry y="30" width="200" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="29" value="FK = Foreign Key" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontStyle=0;fontColor=#F4A261;" vertex="1" parent="27">
+          <mxGeometry y="55" width="200" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="1 ----&lt; N = One to Many" style="align=left;strokeColor=inherit;fillColor=none;spacingLeft=4;fontStyle=0;fontColor=#ffffff;" vertex="1" parent="27">
+          <mxGeometry y="80" width="200" height="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
